@@ -6,6 +6,22 @@ Renovate writes the entries for its updates with `scripts/bump-epoch.sh`. The GH
 the five newest versions, and the GitHub release for each tag has the same notes.
 <!-- releases -->
 
+## 3.1.2-r3 (2026-12-11)
+
+Rebuilt with updated Wolfi packages. The FIPS module itself (OpenSSL FIPS Provider 3.1.2,
+CMVP #4985) is built from the same validated source.
+
+| Package | From | To |
+| :--- | :--- | :--- |
+| `build-base` | 1-r10 | 1-r11 |
+| `busybox` | 1.38.0-r3 | 1.38.0-r4 |
+| `ca-certificates-bundle` | 20261020-r0 | 20261020-r1 |
+| `linux-headers` | 7.3.1-r0 | 7.3.8-r0 |
+| `melange` | 0.63.2 | 0.66.2 |
+| `openssl-3.6` | 3.6.5-r1 | 3.6.5-r2 |
+| `openssl` | 3.6.5-r6 | 3.6.5-r8 |
+| `perl` | 5.44.0-r4 | 5.44.0-r5 |
+
 ## 3.1.2-r2 (2026-10-31)
 
 Rebuilt with updated Wolfi packages. The FIPS module itself (OpenSSL FIPS Provider 3.1.2,
